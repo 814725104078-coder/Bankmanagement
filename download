@@ -1,0 +1,17 @@
+# Executable files
+*.exe
+*.out
+
+# Compiled object files
+*.o
+
+# Generated account database
+accounts.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
